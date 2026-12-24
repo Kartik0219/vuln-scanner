@@ -1,5 +1,9 @@
 # Vulnerability Scanner & Reporting Tool
 
+**What it does:** runs Nmap against a lab network (or reads a saved Nmap XML report), matches service versions against a small curated CVE list and reports severity and the fix, so a SOC analyst can see which open services match known vulnerable versions in that list.
+
+**MITRE ATT&CK:** its CVE catalog maps each flaw to the technique it enables: T1190 Exploit Public-Facing Application, T1210 Exploitation of Remote Services (CVE-2017-0144, EternalBlue) and T1499 Endpoint Denial of Service (OpenSSH long-password DoS). It finds exposure, not attacks in progress.
+
 A command-line tool that scans lab networks (or analyzes saved Nmap XML
 reports), stores results in SQLite for historical comparison, cross-
 references discovered service versions against a curated CVE catalog,
